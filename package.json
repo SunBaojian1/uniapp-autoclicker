@@ -1,0 +1,25 @@
+{
+  "name": "AutoClicker-AccessibilityService",
+  "id": "AutoClicker-AccessibilityService",
+  "version": "1.0.0",
+  "description": "自动连点器无障碍服务插件",
+  "_dp_type": "nativeplugin",
+  "_dp_nativeplugin": {
+    "android": {
+      "plugins": [
+        {
+          "type": "module",
+          "name": "AutoClicker-AccessibilityService",
+          "class": "io.dcloud.uniplugin.autoclicker.AutoClickerModule"
+        }
+      ],
+      "integrateType": "aar",
+      "dependencies": [],
+      "permissions": [
+        "android.permission.BIND_ACCESSIBILITY_SERVICE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    }
+  }
+}
+
